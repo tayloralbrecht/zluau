@@ -1,0 +1,23 @@
+.{
+    .name = .luaz,
+    .version = "0.3.0",
+
+    .fingerprint = 0xceb8ffd87c49e0c3, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.14.1",
+
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+
+    .dependencies = .{
+        .luau = .{
+            .url = "https://github.com/luau-lang/luau/archive/refs/tags/0.686.tar.gz",
+            .hash = "N-V-__8AAL1RoQB6sHvjYcFOR1l7LzYzS9r7VhsiKfNlEN_1",
+            .lazy = true,
+        },
+    },
+}
